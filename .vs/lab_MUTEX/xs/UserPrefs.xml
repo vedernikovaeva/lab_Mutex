@@ -1,0 +1,25 @@
+﻿<Properties StartupConfiguration="{48D3F9E5-E32B-45B3-9023-7E7ED2C58C92}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workbench ActiveDocument="lab_MUTEX/Program.cs">
+    <Files>
+      <File FileName="lab_MUTEX/Program.cs" Line="27" Column="34" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="lab_MUTEX">
+            <Node name="lab_MUTEX">
+              <Node name="Program.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.lab__MUTEX FirstBuild="True" PreferredExecutionTarget="MonoDevelop.Default" />
+</Properties>
